@@ -1,6 +1,6 @@
 <div align="center">
 
-# no me vendas humo
+# No me vendas humo
 
 **Software sin humo · Ingeniería práctica, herramientas útiles y divulgación técnica en español.**
 
